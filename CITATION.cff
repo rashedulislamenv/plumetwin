@@ -5,6 +5,7 @@ type: software
 version: 0.1.0
 date-released: 2026-12-05
 license: MIT
+repository-code: "https://github.com/rashedulislamenv/plumetwin"
 authors:
   - family-names: Islam
     given-names: "Md. Rashedul"
