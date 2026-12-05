@@ -1,0 +1,26 @@
+{
+  "schema": "plumetwin-state/1",
+  "site_name": "Synthetic demonstration site (not real data)",
+  "units": {
+    "length": "m",
+    "time": "day",
+    "concentration": "mg/L"
+  },
+  "site": {
+    "source_x": 40.0,
+    "source_y": 60.0,
+    "flow_direction_deg": 20.0
+  },
+  "parameters": {
+    "source_concentration": 6.0,
+    "velocity": 0.05,
+    "alpha_x": 8.0,
+    "alpha_y": 0.8,
+    "alpha_z": 0.05,
+    "source_width": 12.0,
+    "source_thickness": 3.0,
+    "retardation": 1.5,
+    "decay_rate": 0.001
+  },
+  "history": []
+}
