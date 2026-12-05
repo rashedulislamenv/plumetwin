@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "plumetwin: a lightweight digital-twin toolkit for dissolved hydrocarbon plume delineation"
+type: software
+version: 0.1.0
+date-released: 2026-12-05
+license: MIT
+authors:
+  - family-names: Islam
+    given-names: "Md. Rashedul"
+abstract: >-
+  Screening-level Python toolkit that couples the Domenico (1987) analytical
+  transport model with monitoring-well data: interpolation (IDW, ordinary
+  kriging), plume delineation above a user-supplied threshold with GeoJSON
+  export, and calibration of the model to monitoring rounds. An independent
+  open implementation of the general approach of the related publication
+  listed under references; not the code or data used in that paper.
+keywords:
+  - groundwater
+  - contaminant transport
+  - plume delineation
+  - kriging
+  - digital twin
+references:
+  - type: article
+    title: "GIS-Integrated Digital Twin Framework for Dynamic Environmental Site Assessment and Contaminated Plume Delineation in Petroleum Hydrocarbon Spill Zones"
+    authors:
+      - family-names: Anokye
+        given-names: A.
+      - family-names: Islam
+        given-names: M. R.
+    journal: "American Journal of Data Science and Analytics"
+    volume: 5
+    issue: 12
+    start: 1
+    end: 42
+    year: 2024
